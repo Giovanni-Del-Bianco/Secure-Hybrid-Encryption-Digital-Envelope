@@ -1,0 +1,40 @@
+# ==============================
+# Executable Files
+# ==============================
+# Ignore compiled executables
+seal
+open
+
+# ==============================
+# Object Files and Temporary Files
+# ==============================
+# Ignore object files generated during compilation
+*.o
+
+# Ignore swap files created by editors (e.g., Vim)
+*.swp
+
+# Ignore macOS system files
+.DS_Store
+
+# ==============================
+# Security: Never upload keys or sensitive data
+# ==============================
+# Exclude PEM files (typically used for RSA keys or certificates)
+*.pem
+
+# Exclude encryption/decryption output files (test artifacts)
+*.enc
+*.dec
+
+# ==============================
+# IDE and Build Directories
+# ==============================
+# Ignore Visual Studio Code settings
+.vscode/
+
+# Ignore JetBrains IDEs (CLion, IntelliJ, etc.)
+.idea/
+
+# Ignore compiled binaries directory
+bin/
